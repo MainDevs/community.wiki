@@ -15,3 +15,7 @@ Un accent particulier est mis sur les développeurs francophones dans le but de 
 Permettre aux développeurs francophones de développer une mentalité positive d'adaptaion aux nouvelles pratiques et savoir-faires en matière de développement de logiciels, afin de bénéficier des connaissances et d'avoir une exposition complète au monde, indifferement des barrières lingustiques et techniques qui justifient le retard accusé sur les développeurs anglophones.  
 
 ## 4. Liens Utiles
+  
+* [Programmes](https://github.com/MainDevs/community/wiki/Programmes)
+* [Contact](https://github.com/MainDevs/community/wiki/Contacts)
+* [Code de Conduite](https://github.com/MainDevs/community/wiki/Code-de-Conduite)
