@@ -17,5 +17,5 @@ Permettre aux développeurs francophones de développer une mentalité positive 
 ## 4. Liens Utiles
   
 * [Programmes](https://github.com/MainDevs/community/wiki/Programmes)
-* [Contact](https://github.com/MainDevs/community/wiki/Contacts)
+* [Contactez-nous](https://github.com/MainDevs/community/wiki/Contacts)
 * [Code de Conduite](https://github.com/MainDevs/community/wiki/Code-de-Conduite)
