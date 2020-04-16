@@ -2,7 +2,7 @@
 Le perfectionnement des développeurs, par les développeurs pour les développeurs.
 
 ***
-![](https://lh3.googleusercontent.com/5cMhuuoew-O1P3ovu2D-9hOvLWQBIhL6V65JgC-a_row8NkTn2bjjTmf1_Spjpuha6k51ne5l0_qZ2irg3YzafN6V6J4DiZyIFrWfr_W-i65cM3qjK_l5wVbD8wXUvqZwIzgbsekCd6tRFWQR4eVeGNruDJjDLVHEEE6werCxW9JlWwYRAHhUnusoumc7jlrI2wCqdBIxAqFiIjjxJH61FXex2QEMIpXq7Nfb4jREYsKppIx1ApHFapbvTT3cAiRbViqpFk09BZ9is5Wx_EADd6hNrQ7G8QRaUeorO3-u-SrD0fRDcs1SLmijMdM9PcNc_ypcnIv99IyJGoXNpKUi16n4XWGkHy0GkO6Y8XJU_cKFLpJWcciEQ0eWssMEEzLxnDqid6qt5ahxb_feF5_CZcpGPul1ygJVdcmQByvBPlr2UD7UyjNM_OMBIX4xatQDbO4tMej6rtxQraLktbiH9r-TFAtDteR_kaBZr5ZgTwK3vF-M6XxsXInxgOFEud-asB5Hq1Q51ty0pg4RPB7GX5vCgiHBIoeCMXWJlW2Ccpw3mU75yKYNugYqEJyeG_EZcjsVskRBar4nGgR9lEx-BBGSHGmSBkKHL9ROieOvuhQSA4W7urdxzk4pgyw7R6c-ZrLK-VDygY-rtaNkYCb6TsoKGnqHj0xmcN8GMRLo7n-Y3nJHYMdVehWt09-=w359-h267-no)
+![](https://github-logo-48.s3.us-east-2.amazonaws.com/rsz_main_dev_semicolon_white.png)
 ***
 ## 1. Qui sommes nous?
 **MainDevs** est une communauté de développeurs passionés et dynamiques.  
