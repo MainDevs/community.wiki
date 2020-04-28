@@ -34,3 +34,5 @@ Ouvrez l'invite de commande et configurez votre nom et email en tapant les comma
 `git config --global user.email "votre email"`.
 
 ## **III. Utilisation**
+
+**L'utilisation se fera de façon pratique et interactive une fois que l'installation et la configuration seront terminées.**
