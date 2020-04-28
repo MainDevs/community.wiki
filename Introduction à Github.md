@@ -35,4 +35,4 @@ Ouvrez l'invite de commande et configurez votre nom et email en tapant les comma
 
 ## **III. Utilisation**
 
-**L'utilisation se fera de façon pratique et interactive une fois que l'installation et la configuration seront terminées.**
+**La rubrique "Comment utiliser GitHub" sera présentéé de façon pratique et interactive une fois que l'installation et la configuration seront terminées.**
